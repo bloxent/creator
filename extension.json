@@ -1,0 +1,23 @@
+{
+  "id": "creator",
+  "name": "Creator",
+  "version": "1.0.0",
+  "author": "Zrzur",
+  "license": "PolyForm-Perimeter-1.0.0",
+  "icon": "art/icon.png",
+  "description": "People make their own servers within the share you give them. Only what runs counts, if you like: five servers may be kept, and those that fit may run.",
+  "provider": "Creator\\CreatorProvider",
+  "autoload": { "Creator\\": "php/" },
+  "requires": { "panel": "^2.0", "php": "^8.3", "sdk": "^2.0" },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "prefix": "creat",
+    "screens": [
+      { "id": "people", "area": "account", "path": "new-server", "nav": { "label": "New server", "icon": "hammer", "order": 10 } },
+      { "id": "admin", "area": "admin", "path": "creator", "nav": { "label": "Creator", "icon": "hammer", "group": "Servers", "order": 30 } }
+    ]
+  },
+  "routes": { "root": ["creator-files"] },
+  "keywords": ["servers", "quota", "self-service", "create"]
+}

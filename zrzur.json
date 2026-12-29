@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "kinds": [
+    { "id": "ready", "group": "servers", "for": ["person"], "on": true, "mail": true },
+    { "id": "failed", "group": "servers", "for": ["person"], "on": true, "mail": true },
+    { "id": "refused", "group": "servers", "for": ["person"], "on": true, "mail": true },
+    { "id": "ends", "group": "servers", "for": ["person"], "on": true, "mail": true },
+    { "id": "ended", "group": "servers", "for": ["person"], "on": true, "mail": true },
+    { "id": "deletes", "group": "servers", "for": ["person"], "on": true, "mail": true },
+    { "id": "deleted", "group": "servers", "for": ["person"], "on": true, "mail": true },
+    { "id": "righted", "group": "servers", "for": ["person", "event"], "on": true, "mail": false },
+    { "id": "wish", "group": "other", "for": ["event"], "on": false, "mail": false }
+  ]
+}
